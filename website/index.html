@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyTasker — Student Life &amp; Course Management</title>
+<meta name="description" content="StudyTasker keeps your timetable, assignments, quizzes, notes and exams in one beautifully simple, offline Android app. Free download.">
+<meta property="og:title" content="StudyTasker — The semester, mastered.">
+<meta property="og:description" content="Timetable, assignments, quizzes, notes and exams in one offline Android app. Free.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F4F5FA">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="panel t"></div><div class="panel b"></div>
+  <div class="mark">
+    <svg viewBox="0 0 64 64" fill="none" stroke="#E91E63" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="3" width="12" height="6" rx="2"/><circle cx="32" cy="36" r="23"/><g class="hand"><path d="M32 22v15h11"/></g></svg>
+    <span class="ring-load"></span><div class="pct"></div>
+    <div class="nm">STUDYTASKER</div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<nav id="nav">
+  <a href="#top" class="brand"><img src="assets/logo.svg" alt=""><span><span style="color:#0288D1">STUDY</span><span style="color:#4F46E5">TASKER</span></span></a>
+  <div class="links">
+    <a href="#experience">Experience</a><a href="#features">Features</a><a href="#themes">Themes</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+  </div>
+  <a href="downloads/StudyTasker.apk" download class="btn btn-gold btn-sm magnetic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg><span>Download</span></a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="aurora"><i></i><i></i><i></i></div>
+  <div class="particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow fade-up" style="--d:.1s"><span class="type">Version 1.0.0 · Android</span></span>
+      <h1><span class="w"><span style="--i:0">The</span></span> <span class="w"><span style="--i:1">semester,</span></span> <span class="w"><span style="--i:2"><em>mastered.</em></span></span> </h1>
+      <p class="lead fade-up" style="--d:.7s">Your timetable, assignments, quizzes, class notes and exam dates, gathered into one beautifully quiet app that reminds you before anything is due.</p>
+      <div class="cta fade-up" style="--d:.85s">
+        <a href="downloads/StudyTasker.apk" download class="btn btn-gold magnetic pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10h10v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M7 10a5 5 0 0 1 10 0M9 6.5 7.8 4.5M15 6.5l1.2-2"/><circle cx="10" cy="8" r=".6"/><circle cx="14" cy="8" r=".6"/></svg>Download for Android</a>
+        <a href="#experience" class="btn btn-line magnetic">Explore the app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="trust fade-up" style="--d:1s">
+        <div><b>Free</b>No ads, ever</div>
+        <div><b>Offline</b>Data stays on device</div>
+        <div><b>54.3 MB</b>Single APK</div>
+      </div>
+    </div>
+
+    <div class="stage fade-up" style="--d:.4s">
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <div class="tilt" id="tilt">
+        <div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Good morning 👋</small><h4>Faizan Malik</h4></div><span class="ava">FM</span></div><div class="s-hero"><small>Today · Tuesday</small><b>4 classes · 2 tasks due</b><div class="s-stats"><div><b>6</b>Courses</div><div><b>5</b>Tasks</div><div><b>2</b>Quizzes</div></div></div><div class="s-sec">Up next <span>See all</span></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>Mobile App Dev</b><small>Lab 3 · Block C</small></div><em class="tm">08:30</em></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Data Structures</b><small>Room 302</small></div><em class="tm">10:15</em></div><div class="s-sec">Assignments <span>Swipe to finish</span></div><div class="swipe"><span>✓ Done</span><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Lab Report 2</b><small>Data Structures</small></div><em class="chip" style="--h:#EF4444">Today</em></div></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Problem Set 3</b><small>Linear Algebra</small></div><em class="chip" style="--h:#4F46E5">2 days</em></div></div><div class="s-nav"><div class="on"><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div>        <div class="glass g1"><span class="ic" style="background:rgba(233,30,99,.18)">⏰</span><div><b>Quiz in 1 hour</b><small>Chapter 3 · Data Types</small></div></div>
+        <div class="glass g2"><span class="ic" style="background:rgba(16,185,129,.18)">✓</span><div><b>Task completed</b><small>Lab Report 2</small></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll<i></i></div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Timetable</span><span>Assignments</span><span>Quizzes</span><span>Class Notes</span><span>Exams</span><span>Reminders</span><span>Dark Mode</span><span>Offline</span><span>Timetable</span><span>Assignments</span><span>Quizzes</span><span>Class Notes</span><span>Exams</span><span>Reminders</span><span>Dark Mode</span><span>Offline</span></div></div>
+
+<!-- ============ STATS ============ -->
+<section style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div><b><span class="count" style="--to:6"></span></b><small>Modules in one app</small></div>
+      <div><b><span class="count" style="--to:20"></span></b><small>Distinct course colours</small></div>
+      <div><b><span class="count" style="--to:4"></span></b><small>Reminder types</small></div>
+      <div><b><span class="count" style="--to:100"></span><sup>%</sup></b><small>Offline, no account</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOWCASE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">The experience</span>
+      <h2>Five screens. <em>One calm semester.</em></h2>
+      <p>Scroll through StudyTasker the way you'll use it: from your morning dashboard to the week of finals.</p>
+    </div>
+    <div class="show">
+                <article class="step reveal">
+          <div class="txt">
+            <span class="num">01</span>
+            <span class="k">The dashboard</span>
+            <h3>Your day, <em>at a glance.</em></h3>
+            <p>Open the app and see today&#039;s classes, what&#039;s due next and how many quizzes are coming, all on one calm screen.</p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Up-next classes in time order</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Course, task and quiz totals</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Greets you by name</li></ul>
+          </div>
+          <div class="m-phone"><span class="halo h0"></span><div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Good morning 👋</small><h4>Faizan Malik</h4></div><span class="ava">FM</span></div><div class="s-hero"><small>Today · Tuesday</small><b>4 classes · 2 tasks due</b><div class="s-stats"><div><b>6</b>Courses</div><div><b>5</b>Tasks</div><div><b>2</b>Quizzes</div></div></div><div class="s-sec">Up next <span>See all</span></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>Mobile App Dev</b><small>Lab 3 · Block C</small></div><em class="tm">08:30</em></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Data Structures</b><small>Room 302</small></div><em class="tm">10:15</em></div><div class="s-sec">Assignments <span>Swipe to finish</span></div><div class="swipe"><span>✓ Done</span><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Lab Report 2</b><small>Data Structures</small></div><em class="chip" style="--h:#EF4444">Today</em></div></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Problem Set 3</b><small>Linear Algebra</small></div><em class="chip" style="--h:#4F46E5">2 days</em></div></div><div class="s-nav"><div class="on"><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div></div>
+        </article>
+                <article class="step reveal flip">
+          <div class="txt">
+            <span class="num">02</span>
+            <span class="k">My Schedule</span>
+            <h3>A timetable that <em>knows the room.</em></h3>
+            <p>Build your week slot by slot. Every class keeps its room number, building or online meeting link.</p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Day tabs from Monday to Friday</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Start and end time per slot</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Alert before each class starts</li></ul>
+          </div>
+          <div class="m-phone"><span class="halo h1"></span><div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>This week</small><h4>My Schedule</h4></div></div><div class="s-tabs"><span class="">Mon</span><span class="on">Tue</span><span class="">Wed</span><span class="">Thu</span><span class="">Fri</span></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>Mobile App Dev</b><small>Lab 3 · Block C</small></div><em class="tm">08:30<br>10:00</em></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Data Structures</b><small>Room 302</small></div><em class="tm">10:15<br>11:45</em></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Linear Algebra</b><small>Hall 402</small></div><em class="tm">12:00<br>13:30</em></div><div class="s-row"><i class="bar" style="background:#0F766E"></i><div><b>Computer Networks</b><small>Zoom · Online</small></div><em class="tm">14:00<br>15:30</em></div><div class="s-row"><i class="bar" style="background:#E11D48"></i><div><b>Tech Writing</b><small>Google Meet link</small></div><em class="tm">15:45<br>16:45</em></div></div><div class="s-nav"><div class=""><i></i>Home</div><div class="on"><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div></div>
+        </article>
+                <article class="step reveal">
+          <div class="txt">
+            <span class="num">03</span>
+            <span class="k">Tasks/Quiz</span>
+            <h3>Swipe it. <em>Done.</em></h3>
+            <p>Assignments and quizzes with live countdowns. When something is finished, swipe the card away.</p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Due date and time on every task</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Colour-coded countdown chips</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Reminders before the deadline</li></ul>
+          </div>
+          <div class="m-phone"><span class="halo h2"></span><div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Assignments & Quizzes</small><h4>Tasks/Quiz</h4></div></div><div class="s-tabs"><span class="on">Assignments</span><span>Quizzes</span></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Lab Report 2</b><small>Due Today · 23:59</small></div><em class="chip" style="--h:#EF4444">Today</em></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Problem Set 3</b><small>Due Thu · 17:00</small></div><em class="chip" style="--h:#4F46E5">2 days</em></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>UI Wireframes</b><small>Due Mon · 09:00</small></div><em class="chip" style="--h:#34D399">6 days</em></div><div class="s-row"><i class="bar" style="background:#0F766E"></i><div><b>Network Topology</b><small>Due Wed · 12:00</small></div><em class="chip" style="--h:#FBBF24">8 days</em></div></div><div class="s-nav"><div class=""><i></i>Home</div><div class=""><i></i>My Schedule</div><div class="on"><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div></div>
+        </article>
+                <article class="step reveal flip">
+          <div class="txt">
+            <span class="num">04</span>
+            <span class="k">Class Notes</span>
+            <h3>Every lecture, <em>findable.</em></h3>
+            <p>Keep summaries and reference links under the right course, then find them in seconds with search.</p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Search notes, summaries and links</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Copy any note in one tap</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Tagged with the course colour</li></ul>
+          </div>
+          <div class="m-phone"><span class="halo h3"></span><div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Resources</small><h4>Class Notes</h4></div></div><div class="s-search">⌕ &nbsp;Search notes, summaries, or links…</div><div class="s-note"><span class="tag" style="--h:#1D4ED8">Mobile App Dev</span><b>Chapter 4 Lecture Notes</b><p>Provider state management, widget lifecycle and navigation routes.</p></div><div class="s-note"><span class="tag" style="--h:#047857">Data Structures</span><b>Trees &amp; Graphs Summary</b><p>BFS vs DFS, traversal orders and the complexity table.</p></div><div class="s-note"><span class="tag" style="--h:#EA580C">Linear Algebra</span><b>Past Papers — Drive</b><p>drive.google.com/… slides and past papers folder</p></div></div><div class="s-nav"><div class=""><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class="on"><i></i>Class Notes</div></div></div></div></div>
+        </article>
+                <article class="step reveal">
+          <div class="txt">
+            <span class="num">05</span>
+            <span class="k">Exams Hub</span>
+            <h3>Exam week, <em>without surprises.</em></h3>
+            <p>Midterms and finals with date, time and room, plus a countdown so nothing sneaks up on you.</p>
+            <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Midterm and final entries</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Venue and room number</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Exam schedule alerts</li></ul>
+          </div>
+          <div class="m-phone"><span class="halo h4"></span><div class="phone "><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Midterms & finals</small><h4>Exams Hub 🎓</h4></div></div><div class="s-exam" style="background:linear-gradient(135deg,#1D4ED8,#4338CA)"><small>Midterm Examination</small><b>Mobile App Dev</b><div><span>📅 Mon, 12 Jan</span><span>🕘 09:00</span></div><em>in 4 days</em></div><div class="s-exam" style="background:linear-gradient(135deg,#047857,#0F766E)"><small>Midterm Examination</small><b>Data Structures</b><div><span>📅 Wed, 14 Jan</span><span>🕘 13:00</span></div><em>in 6 days</em></div><div class="s-exam" style="background:linear-gradient(135deg,#E11D48,#BE123C)"><small>Final Exam</small><b>Linear Algebra</b><div><span>📅 Mon, 2 Feb</span><span>📍 Main Auditorium</span></div><em>in 25 days</em></div></div><div class="s-nav"><div class="on"><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div></div>
+        </article>
+            </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features" style="padding-top:60px">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Crafted details</span>
+      <h2>Small touches, <em>quietly brilliant.</em></h2>
+    </div>
+    <div class="bento">
+            <div class="card w2 reveal" style="--d:0s">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+        <h3>Reminders on your terms</h3>
+        <p>Four separate alert types for classes, assignments, quizzes and exams, with the advance timing you choose.</p>
+                  <div class="alerts">
+            <div>Class schedule alerts<span class="tog"></span></div><div>Assignment reminders<span class="tog"></span></div><div>Quiz reminders<span class="tog"></span></div><div>Exam schedule alerts<span class="tog"></span></div>          </div>
+                      </div>
+            <div class="card w1 reveal" style="--d:0.1s">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span>
+        <h3>Fully offline</h3>
+        <p>Stored on your phone in a local database. No account, no server, no internet needed.</p>
+                      </div>
+            <div class="card w1 reveal" style="--d:0.2s">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1.3"/><circle cx="17.5" cy="10.5" r="1.3"/><circle cx="8.5" cy="7.5" r="1.3"/><circle cx="6.5" cy="12.5" r="1.3"/><path d="M12 2a10 10 0 1 0 0 20c1 0 2-.8 2-2 0-1.2-1-1.7-1-2.7 0-1 .9-1.8 2-1.8H17a5 5 0 0 0 5-5C22 5.6 17.5 2 12 2z"/></svg></span>
+        <h3>20 course colours</h3>
+        <p>Distinct high-contrast colours that follow each course through the whole app.</p>
+                          <div class="sw"><i style="background:#1D4ED8"></i><i style="background:#047857"></i><i style="background:#EA580C"></i><i style="background:#DC2626"></i><i style="background:#0284C7"></i><i style="background:#7C3AED"></i><i style="background:#E11D48"></i><i style="background:#65A30D"></i><i style="background:#D97706"></i><i style="background:#0F766E"></i><i style="background:#C026D3"></i><i style="background:#F97316"></i><i style="background:#1E3A8A"></i><i style="background:#581C87"></i><i style="background:#14532D"></i><i style="background:#78350F"></i><i style="background:#06B6D4"></i><i style="background:#831843"></i><i style="background:#854D0E"></i><i style="background:#4338CA"></i></div>
+              </div>
+            <div class="card w1 reveal" style="--d:0s">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+        <h3>Student profile</h3>
+        <p>Your name, student ID, semester and department, editable any time.</p>
+                      </div>
+            <div class="card w1 reveal" style="--d:0.1s">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+        <h3>Clean slate</h3>
+        <p>New semester? Reset all app data from Settings in one step.</p>
+                      </div>
+          </div>
+  </div>
+</section>
+
+<!-- ============ THEMES ============ -->
+<section id="themes" style="padding-top:60px">
+  <div class="wrap compare-wrap">
+    <div class="head reveal" style="margin:0">
+      <span class="eyebrow">Two moods</span>
+      <h2>Daylight clarity. <em>Carbon Dark</em> for the late nights.</h2>
+      <p>Watch the phone glide between both themes. Switch any time from Settings, and StudyTasker remembers your choice. Hover to pause.</p>
+      <div class="cmp-labels"><span>☀ Light</span><span>☾ Carbon Dark</span></div>
+    </div>
+    <div class="compare reveal" id="compare">
+      <div class="phone "><span class="island"></span><div class="scr dark"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Good morning 👋</small><h4>Faizan Malik</h4></div><span class="ava">FM</span></div><div class="s-hero"><small>Today · Tuesday</small><b>4 classes · 2 tasks due</b><div class="s-stats"><div><b>6</b>Courses</div><div><b>5</b>Tasks</div><div><b>2</b>Quizzes</div></div></div><div class="s-sec">Up next <span>See all</span></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>Mobile App Dev</b><small>Lab 3 · Block C</small></div><em class="tm">08:30</em></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Data Structures</b><small>Room 302</small></div><em class="tm">10:15</em></div><div class="s-sec">Assignments <span>Swipe to finish</span></div><div class="swipe"><span>✓ Done</span><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Lab Report 2</b><small>Data Structures</small></div><em class="chip" style="--h:#EF4444">Today</em></div></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Problem Set 3</b><small>Linear Algebra</small></div><em class="chip" style="--h:#4F46E5">2 days</em></div></div><div class="s-nav"><div class="on"><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div>      <div class="phone top"><span class="island"></span><div class="scr light"><div class="s-sb"><span>9:41</span><span class="sig"><i></i><i></i><i></i> 87%</span></div><div class="s-body"><div class="s-top"><div><small>Good morning 👋</small><h4>Faizan Malik</h4></div><span class="ava">FM</span></div><div class="s-hero"><small>Today · Tuesday</small><b>4 classes · 2 tasks due</b><div class="s-stats"><div><b>6</b>Courses</div><div><b>5</b>Tasks</div><div><b>2</b>Quizzes</div></div></div><div class="s-sec">Up next <span>See all</span></div><div class="s-row"><i class="bar" style="background:#1D4ED8"></i><div><b>Mobile App Dev</b><small>Lab 3 · Block C</small></div><em class="tm">08:30</em></div><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Data Structures</b><small>Room 302</small></div><em class="tm">10:15</em></div><div class="s-sec">Assignments <span>Swipe to finish</span></div><div class="swipe"><span>✓ Done</span><div class="s-row"><i class="bar" style="background:#047857"></i><div><b>Lab Report 2</b><small>Data Structures</small></div><em class="chip" style="--h:#EF4444">Today</em></div></div><div class="s-row"><i class="bar" style="background:#EA580C"></i><div><b>Problem Set 3</b><small>Linear Algebra</small></div><em class="chip" style="--h:#4F46E5">2 days</em></div></div><div class="s-nav"><div class="on"><i></i>Home</div><div class=""><i></i>My Schedule</div><div class=""><i></i>Tasks/Quiz</div><div class=""><i></i>Class Notes</div></div></div></div>      <span class="handle"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTALL ============ -->
+<section id="install">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Install</span>
+      <h2>Yours in <em>under a minute.</em></h2>
+      <p>StudyTasker comes as an APK, so you install it directly rather than through the Play Store.</p>
+    </div>
+    <div class="install">
+      <div class="timeline" id="timeline"><span class="fill"></span>
+                <div class="tstep reveal" data-n="1"><h4>Download the APK</h4><p>Tap the download button on your Android phone. The APK saves straight to your Downloads.</p></div>
+                <div class="tstep reveal" data-n="2"><h4>Allow the install</h4><p>Open the file. Android asks you to allow your browser or Files app to install unknown apps. Turn it on.</p></div>
+                <div class="tstep reveal" data-n="3"><h4>Install &amp; open</h4><p>Tap Install. If Play Protect warns about an unrecognised developer, tap &quot;More details&quot;, then &quot;Install anyway&quot;.</p></div>
+                <div class="tstep reveal" data-n="4"><h4>Set up your semester</h4><p>Enter your name, add your courses, and allow notifications so reminders can reach you.</p></div>
+              </div>
+      <aside class="dl reveal">
+        <span class="appicon"><img src="assets/logo.svg" alt=""></span>
+        <h3>StudyTasker <span class="gold"><em>for Android</em></span></h3>
+        <p>Free. No sign-up. No ads.</p>
+        <div class="specs">
+          <div>Version<b>1.0.0</b></div>
+          <div>Size<b>54.3 MB</b></div>
+          <div>Updated<b>December 2026</b></div>
+          <div>Internet<b>Not required</b></div>
+        </div>
+        <a href="downloads/StudyTasker.apk" download class="btn btn-gold magnetic" style="width:100%;justify-content:center"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download StudyTasker.apk</a>
+        <div class="qr"><p><b>On your computer?</b>Open this page on your Android phone to download the app directly.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding-top:40px">
+  <div class="wrap faq">
+    <div class="head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2>Good to <em>know.</em></h2>
+    </div>
+    <div class="reveal">
+            <details class="q" open>
+        <summary>Is StudyTasker free?<i></i></summary>
+        <div class="a"><p>Yes. It is completely free, with no ads and no in-app purchases.</p></div>
+      </details>
+            <details class="q">
+        <summary>Where is my data stored?<i></i></summary>
+        <div class="a"><p>Everything is saved in a local database on your phone. Nothing is uploaded and no account is needed.</p></div>
+      </details>
+            <details class="q">
+        <summary>Why isn&#039;t it on the Play Store?<i></i></summary>
+        <div class="a"><p>It is an independent student project distributed directly as an APK, which is why Android asks you to allow installs from unknown sources.</p></div>
+      </details>
+            <details class="q">
+        <summary>Is there an iPhone version?<i></i></summary>
+        <div class="a"><p>Not yet. StudyTasker is built with Flutter, so iOS is possible in the future, but today it is Android only.</p></div>
+      </details>
+            <details class="q">
+        <summary>I&#039;m not getting reminders.<i></i></summary>
+        <div class="a"><p>Check that you allowed notifications, that the toggles are on in Settings, and that battery optimisation isn&#039;t stopping StudyTasker in the background.</p></div>
+      </details>
+            <details class="q">
+        <summary>How do I start fresh?<i></i></summary>
+        <div class="a"><p>Open Settings and choose &quot;Reset All App Data&quot;. This deletes all courses, tasks, notes and exams from the device.</p></div>
+      </details>
+          </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <span class="orb"></span><span class="stars"></span><span class="fring f1"></span><span class="fring f2"></span>
+  <div class="wrap reveal" style="position:relative">
+    <span class="eyebrow">Begin</span>
+    <h2>Make this semester <br><em>effortless.</em></h2>
+    <p class="sub">Free, offline and ready in under a minute.</p>
+    <a href="downloads/StudyTasker.apk" download class="btn btn-gold magnetic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10h10v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M7 10a5 5 0 0 1 10 0M9 6.5 7.8 4.5M15 6.5l1.2-2"/><circle cx="10" cy="8" r=".6"/><circle cx="14" cy="8" r=".6"/></svg>Download for Android · 54.3 MB</a>
+  </div>
+</section>
+
+<a href="#top" class="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+<footer>
+  <div class="wrap foot">
+    <a href="#top" class="brand"><img src="assets/logo.svg" alt=""><span><span style="color:#0288D1">STUDY</span><span style="color:#4F46E5">TASKER</span></span></a>
+    <span>Crafted with Flutter by <a href="https://github.com/MrFaizan44" target="_blank" rel="noopener" style="color:#F8FAFC">Faizan Malik</a> · © 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
